@@ -44,7 +44,7 @@ Make sure you have **Python 3.8 or higher**.
 
 Then install the required libraries:
 
---> pip install pandas numpy scikit-learn streamlit nltk
+--> pip install -r requirements.txt
 
 --> Step 1: Train the Model (Run this command to train and save the model): python train_model.py
 
